@@ -40,6 +40,12 @@
 - [File Transfer Cheatsheet](Cheatsheets/file-transfer-commands.md)
 - [Nibbles Commands Cheatsheet](Cheatsheets/nibbles-enumeration-commands.md)
 
+## 🗃️ FTP Enumeration
+
+- [Complete FTP Enumeration notes](Topics-for-Studies/FTP-Enumeration.md)
+- [FTP Commands Cheatsheet](Cheatsheets/ftp-enumeration-commands.md)
+- [Lab 003 — InFreight FTP Enumeration](Labs/003-ftp-enumeration-infreight.md)
+
 ## 📚 Current lab library
 
 | # | Topic | Techniques | Verification |
