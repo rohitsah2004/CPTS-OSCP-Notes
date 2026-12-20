@@ -35,3 +35,5 @@ Find a command by tool or task. Detailed commands from the original lab are pres
 - [File-transfer commands: Python HTTP server, wget, curl, SCP, Base64 and hashes](file-transfer-commands.md)
 - [Nibbles: Nmap, WhatWeb, Gobuster and XML commands](nibbles-enumeration-commands.md)
 - [Practice resources and tutorials](../Topics-for-Studies/Learning-Resources-and-Study-Approach.md)
+
+- [FTP Enumeration — command and FTP response-code cheatsheet](ftp-enumeration-commands.md)
