@@ -26,3 +26,9 @@
 - [Nibbles enumeration and web footprinting — walkthrough reference, not a completed lab](Topics-for-Studies/Nibbles-Enumeration-and-Web-Footprinting.md)
 - [Nibbles initial foothold — walkthrough reference](Topics-for-Studies/Nibbles-Initial-Foothold.md)
 - [Learning resources and study approach](Topics-for-Studies/Learning-Resources-and-Study-Approach.md)
+
+## FTP Enumeration
+
+- [FTP Enumeration study guide](Topics-for-Studies/FTP-Enumeration.md)
+- [FTP command cheatsheet](Cheatsheets/ftp-enumeration-commands.md)
+- [Lab 003 — InFreight FTP v1.1 enumeration](Labs/003-ftp-enumeration-infreight.md)
